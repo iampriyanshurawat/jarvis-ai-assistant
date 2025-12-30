@@ -1,0 +1,5 @@
+.env
+venvJarvis/
+virtual_environment/
+__pycache__/
+*.pyc
